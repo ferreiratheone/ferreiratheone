@@ -1,0 +1,82 @@
+<svg viewBox="0 0 900 470" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="stackedBarClip">
+      <rect x="478" y="68" width="386" height="8" rx="4" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: "JetBrains Mono", "Fira Code", Consolas, Monaco, monospace; }
+  </style>
+
+  <!-- Outer Card -->
+  <rect x="1.5" y="1.5" width="897" height="467" rx="12" fill="#020406" stroke="#D1D5DB" stroke-opacity="0.85" stroke-width="1.5" />
+
+  <!-- Top Left Panel: Radar de linguagens -->
+  <rect x="16" y="16" width="426" height="332" rx="10" fill="#05080B" stroke="#9CA3AF" stroke-opacity="0.65" stroke-width="1.1" />
+  <text x="36" y="46" fill="#00F5A0" font-size="17" font-weight="700" class="sans">Radar de linguagens</text>
+
+  <polygon points="229.0,163.5 250.4,179.0 242.2,204.2 215.8,204.2 207.6,179.0" fill="none" stroke="#2D3748" stroke-width="1" /><polygon points="229.0,141.0 271.8,172.1 255.5,222.4 202.5,222.4 186.2,172.1" fill="none" stroke="#2D3748" stroke-width="1" /><polygon points="229.0,118.5 293.2,165.1 268.7,240.6 189.3,240.6 164.8,165.1" fill="none" stroke="#2D3748" stroke-width="1" /><polygon points="229.0,96.0 314.6,158.2 281.9,258.8 176.1,258.8 143.4,158.2" fill="none" stroke="#2D3748" stroke-width="1" />
+  <line x1="229.0" y1="186.0" x2="229.0" y2="96.0" stroke="#2D3748" stroke-width="1" /><line x1="229.0" y1="186.0" x2="314.6" y2="158.2" stroke="#2D3748" stroke-width="1" /><line x1="229.0" y1="186.0" x2="281.9" y2="258.8" stroke="#2D3748" stroke-width="1" /><line x1="229.0" y1="186.0" x2="176.1" y2="258.8" stroke="#2D3748" stroke-width="1" /><line x1="229.0" y1="186.0" x2="143.4" y2="158.2" stroke="#2D3748" stroke-width="1" />
+  <polygon points="229.0,96.0 265.4,174.2 244.8,207.7 213.5,207.3 207.4,179.0" fill="#00F5A0" fill-opacity="0.22" stroke="#00F5A0" stroke-width="2.2" stroke-linejoin="round" />
+  <circle cx="229.0" cy="96.0" r="4.2" fill="#00F5A0" stroke="#041510" stroke-width="1" /><circle cx="265.4" cy="174.2" r="4.2" fill="#00F5A0" stroke="#041510" stroke-width="1" /><circle cx="244.8" cy="207.7" r="4.2" fill="#00F5A0" stroke="#041510" stroke-width="1" /><circle cx="213.5" cy="207.3" r="4.2" fill="#00F5A0" stroke="#041510" stroke-width="1" /><circle cx="207.4" cy="179.0" r="4.2" fill="#00F5A0" stroke="#041510" stroke-width="1" />
+  <text x="229.0" y="76.0" text-anchor="middle" fill="#F3F4F6" font-size="13" font-weight="500" class="sans">TypeScript</text><text x="331.7" y="156.6" text-anchor="start" fill="#F3F4F6" font-size="13" font-weight="500" class="sans">HTML</text><text x="292.5" y="277.4" text-anchor="start" fill="#F3F4F6" font-size="13" font-weight="500" class="sans">JavaScript</text><text x="165.5" y="277.4" text-anchor="end" fill="#F3F4F6" font-size="13" font-weight="500" class="sans">CSS</text><text x="126.3" y="156.6" text-anchor="end" fill="#F3F4F6" font-size="13" font-weight="500" class="sans">PLpgSQL</text>
+
+  <text x="36" y="330" fill="#D1D5DB" font-size="11.5" class="sans">Proporção de código por linguagem, escala raiz quadrada</text>
+
+  <!-- Top Right Panel: Principais linguagens -->
+  <rect x="458" y="16" width="426" height="332" rx="10" fill="#05080B" stroke="#9CA3AF" stroke-opacity="0.65" stroke-width="1.1" />
+  <text x="478" y="46" fill="#00F5A0" font-size="17" font-weight="700" class="sans">Principais linguagens</text>
+
+  <g clip-path="url(#stackedBarClip)">
+    <rect x="478.00" y="68" width="272.11" height="8" fill="#3178C6" /><rect x="750.11" y="68" width="49.16" height="8" fill="#E34C26" /><rect x="799.27" y="68" width="24.20" height="8" fill="#F1E05A" /><rect x="823.46" y="68" width="23.29" height="8" fill="#A855F7" /><rect x="846.75" y="68" width="17.25" height="8" fill="#336791" />
+  </g>
+  
+    <circle cx="484" cy="100" r="5" fill="#3178C6" />
+    <text x="498" y="104" fill="#F9FAFB" font-size="14" font-weight="500" class="sans">TypeScript</text>
+    <text x="864" y="104" text-anchor="end" fill="#00F5A0" font-size="13.5" font-weight="600" class="mono">70%</text>
+    <rect x="478" y="114" width="386.0" height="6" rx="3" fill="#1F2937" />
+    <rect x="478" y="114" width="272.11" height="6" rx="3" fill="#3178C6" />
+    <circle cx="484" cy="144" r="5" fill="#E34C26" />
+    <text x="498" y="148" fill="#F9FAFB" font-size="14" font-weight="500" class="sans">HTML</text>
+    <text x="864" y="148" text-anchor="end" fill="#00F5A0" font-size="13.5" font-weight="600" class="mono">13%</text>
+    <rect x="478" y="158" width="386.0" height="6" rx="3" fill="#1F2937" />
+    <rect x="478" y="158" width="49.16" height="6" rx="3" fill="#E34C26" />
+    <circle cx="484" cy="188" r="5" fill="#F1E05A" />
+    <text x="498" y="192" fill="#F9FAFB" font-size="14" font-weight="500" class="sans">JavaScript</text>
+    <text x="864" y="192" text-anchor="end" fill="#00F5A0" font-size="13.5" font-weight="600" class="mono">6.3%</text>
+    <rect x="478" y="202" width="386.0" height="6" rx="3" fill="#1F2937" />
+    <rect x="478" y="202" width="24.20" height="6" rx="3" fill="#F1E05A" />
+    <circle cx="484" cy="232" r="5" fill="#A855F7" />
+    <text x="498" y="236" fill="#F9FAFB" font-size="14" font-weight="500" class="sans">CSS</text>
+    <text x="864" y="236" text-anchor="end" fill="#00F5A0" font-size="13.5" font-weight="600" class="mono">6.0%</text>
+    <rect x="478" y="246" width="386.0" height="6" rx="3" fill="#1F2937" />
+    <rect x="478" y="246" width="23.29" height="6" rx="3" fill="#A855F7" />
+    <circle cx="484" cy="276" r="5" fill="#336791" />
+    <text x="498" y="280" fill="#F9FAFB" font-size="14" font-weight="500" class="sans">PLpgSQL</text>
+    <text x="864" y="280" text-anchor="end" fill="#00F5A0" font-size="13.5" font-weight="600" class="mono">4.5%</text>
+    <rect x="478" y="290" width="386.0" height="6" rx="3" fill="#1F2937" />
+    <rect x="478" y="290" width="17.25" height="6" rx="3" fill="#336791" />
+
+  <text x="478" y="330" fill="#9CA3AF" font-size="11.5" class="sans">atualizado em 2026-12-04</text>
+
+  <!-- Bottom Summary Bar -->
+  <rect x="16" y="364" width="868" height="90" rx="10" fill="#05080B" stroke="#9CA3AF" stroke-opacity="0.65" stroke-width="1.1" />
+
+  <line x1="233" y1="382" x2="233" y2="436" stroke="#374151" stroke-width="1" />
+  <line x1="450" y1="382" x2="450" y2="436" stroke="#374151" stroke-width="1" />
+  <line x1="667" y1="382" x2="667" y2="436" stroke="#374151" stroke-width="1" />
+
+  <text x="40" y="394" fill="#E5E7EB" font-size="12.5" class="sans">Repositórios</text>
+  <text x="40" y="430" fill="#00F5A0" font-size="25" font-weight="700" class="sans">30</text>
+
+  <text x="257" y="394" fill="#E5E7EB" font-size="12.5" class="sans">Commits no último ano</text>
+  <text x="257" y="430" fill="#00F5A0" font-size="25" font-weight="700" class="sans">166</text>
+
+  <text x="474" y="394" fill="#E5E7EB" font-size="12.5" class="sans">Pull requests</text>
+  <text x="474" y="430" fill="#00F5A0" font-size="25" font-weight="700" class="sans">0</text>
+
+  <text x="691" y="394" fill="#E5E7EB" font-size="12.5" class="sans">Estrelas recebidas</text>
+  <text x="691" y="430" fill="#00F5A0" font-size="25" font-weight="700" class="sans">0</text>
+</svg>
