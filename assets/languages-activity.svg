@@ -59,7 +59,7 @@
     <rect x="478" y="290" width="386.0" height="6" rx="3" fill="#1F2937" />
     <rect x="478" y="290" width="17.25" height="6" rx="3" fill="#336791" />
 
-  <text x="478" y="330" fill="#9CA3AF" font-size="11.5" class="sans">atualizado em 2026-12-04</text>
+  <text x="478" y="330" fill="#9CA3AF" font-size="11.5" class="sans">atualizado em 2026-12-07</text>
 
   <!-- Bottom Summary Bar -->
   <rect x="16" y="364" width="868" height="90" rx="10" fill="#05080B" stroke="#9CA3AF" stroke-opacity="0.65" stroke-width="1.1" />
@@ -69,10 +69,10 @@
   <line x1="667" y1="382" x2="667" y2="436" stroke="#374151" stroke-width="1" />
 
   <text x="40" y="394" fill="#E5E7EB" font-size="12.5" class="sans">Repositórios</text>
-  <text x="40" y="430" fill="#00F5A0" font-size="25" font-weight="700" class="sans">30</text>
+  <text x="40" y="430" fill="#00F5A0" font-size="25" font-weight="700" class="sans">27</text>
 
   <text x="257" y="394" fill="#E5E7EB" font-size="12.5" class="sans">Commits no último ano</text>
-  <text x="257" y="430" fill="#00F5A0" font-size="25" font-weight="700" class="sans">166</text>
+  <text x="257" y="430" fill="#00F5A0" font-size="25" font-weight="700" class="sans">155</text>
 
   <text x="474" y="394" fill="#E5E7EB" font-size="12.5" class="sans">Pull requests</text>
   <text x="474" y="430" fill="#00F5A0" font-size="25" font-weight="700" class="sans">0</text>
