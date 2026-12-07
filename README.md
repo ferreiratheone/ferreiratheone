@@ -1,104 +1,70 @@
-<!-- HEADER -->
+<!-- ======================================================================= -->
+<!-- TOP HERO BANNER                                                         -->
+<!-- ======================================================================= -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:003B20,100:050505&height=180&section=header&text=MATHEUS%20FERREIRA&fontSize=42&fontColor=00FF66&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Backend,%20Frontend%20%26%20Cybersecurity&descSize=16&descColor=E5E7EB&descAlignY=62" width="100%" alt="Matheus Ferreira Banner" />
+  <img src="./assets/banner-top.png" width="100%" alt="Matheus Ferreira — Full-Stack Developer" />
 </div>
 
+<br/>
+
+<!-- ======================================================================= -->
+<!-- ABOUT ME                                                                -->
+<!-- ======================================================================= -->
+<h2 align="center">About Me</h2>
+
+I'm **Matheus Ferreira** (`@ferreiratheone`), from Brazil 🇧🇷. Full-Stack Developer focused on turning complex ideas into fast, secure, and scalable digital products.
+
+- 🚀 **Building now:** **RazorCloud** (Multi-tenant SaaS with Next.js & RLS) & **GBC Engine** (+90k items ERP DebX indexer)
+- 🛠️ **Shipped:** **SaintLanessa**, **ConsertaAqui** & **Sueth FPS** (`C# / C++`)
+- 💻 **Focus & Goal:** Full-Stack Development, Frontend Architecture, and **Backend & APIs**
+- 🤝 **Open to:** Freelance work, challenging projects, and engineering opportunities
+- 💬 **Any questions?** Feel free to reach out!
+
+<br/>
+
+<!-- ======================================================================= -->
+<!-- LANGUAGES AND ACTIVITY                                                  -->
+<!-- ======================================================================= -->
+<h2 align="center">Languages and activity</h2>
+
 <div align="center">
-  <a href="https://github.com/ferreiratheone">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2800&pause=1000&color=10B981&center=true&vCenter=true&width=680&height=40&lines=FERREIRA.DEV+%E2%80%A2+Construindo+SaaS%2C+APIs+escal%C3%A1veis+e+sistemas+de+alta+performance;Backend+%26+APIs+%E2%80%A2+Arquitetura+Frontend+%E2%80%A2+Cybersecurity+%26+Infra" alt="Typing SVG" />
+  <img src="./assets/languages-activity.svg" width="100%" alt="Radar de linguagens, principais linguagens e atividade no GitHub" />
+</div>
+
+<br/>
+
+<!-- ======================================================================= -->
+<!-- CONTACTS & FOOTER ART                                                   -->
+<!-- ======================================================================= -->
+<h2 align="center">Contacts</h2>
+
+<div align="center">
+  <a href="https://instagram.com/ferreraseven" target="_blank"><img src="https://img.shields.io/badge/INSTAGRAM-00897B?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.linkedin.com/in/matheus-ferreira-240404277" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-00897B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://suethfps.netlify.app" target="_blank"><img src="https://img.shields.io/badge/SUETH_FPS-00897B?style=for-the-badge&logo=netlify&logoColor=white" alt="Sueth FPS" /></a>
+  <a href="https://github.com/ferreiratheone" target="_blank"><img src="https://img.shields.io/badge/GITHUB-00897B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <!-- Descomente e preencha caso queira incluir Gmail, WhatsApp ou Discord:
+  <a href="mailto:seuemail@gmail.com"><img src="https://img.shields.io/badge/GMAIL-00897B?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://wa.me/55SEUNUMERO" target="_blank"><img src="https://img.shields.io/badge/WHATSAPP-00897B?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="https://discord.com/users/SEUID" target="_blank"><img src="https://img.shields.io/badge/DISCORD-00897B?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  -->
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/banner-bottom.png" width="100%" alt="Dark Cyber Matrix Banner" />
+</div>
+
+<br/>
+
+<!-- ======================================================================= -->
+<!-- LANGUAGES & TECHNOLOGIES                                                -->
+<!-- ======================================================================= -->
+<h2 align="center">Languages &amp; Technologies</h2>
+
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,cpp,cs,py,java,postgres,supabase,firebase,linux&perline=7" alt="Linguagens e Tecnologias que utilizo" />
   </a>
-</div>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/matheus-ferreira-240404277" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Matheus_Ferreira-050505?style=for-the-badge&labelColor=003B20&logo=linkedin&logoColor=00FF66" alt="LinkedIn" /></a>
-  <a href="https://suethfps.netlify.app" target="_blank"><img src="https://img.shields.io/badge/Deploy-Sueth_FPS-050505?style=for-the-badge&labelColor=003B20&logo=netlify&logoColor=00FF66" alt="Sueth FPS" /></a>
-  <a href="https://instagram.com/ferreraseven" target="_blank"><img src="https://img.shields.io/badge/Instagram-%40ferreraseven-050505?style=for-the-badge&labelColor=003B20&logo=instagram&logoColor=00FF66" alt="Instagram" /></a>
-  <img src="https://komarev.com/ghpvc/?username=ferreiratheone&label=VISITAS&color=003B20&style=for-the-badge" alt="Profile Views" />
-</div>
-
-<br/>
-
-<!-- SOBRE & CONFIG (2 COLUNAS CORRIGIDAS, SEM INDENTAÇÃO DE 4 ESPAÇOS) -->
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### `>_` Sobre mim
-
-Desenvolvedor **Full-Stack** focado em construir aplicações robustas de ponta a ponta — desde interfaces modernas em React/Next.js até APIs, bancos relacionais com segurança (RLS) e utilitários de baixa latência em C#/C++.
-
-- **Foco atual:** Arquitetura SaaS multi-tenant, performance e segurança
-- **Atuação:** Backend & APIs, Frontend Architecture e Infra/Cybersecurity
-- **Disponível para:** Novos projetos, freelas e oportunidades em desenvolvimento
-
-</td>
-<td width="50%" valign="top">
-
-### `⚡` `ferreira.config.ts`
-
-```ts
-export const developer = {
-  brand: "FERREIRA.DEV",
-  github: "@ferreiratheone",
-  location: "Brasil",
-  role: "Full-Stack Developer",
-  focus: [
-    "Backend & APIs",
-    "Frontend Architecture",
-    "Cybersecurity & Infra",
-  ],
-  status: "Building & Open to Work",
-} as const;
-```
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<!-- PROJETOS EM DESTAQUE -->
-### `//` Projetos em Destaque
-
-| Projeto | Categoria | Descrição & Arquitetura | Acesso |
-| :--- | :--- | :--- | :--- |
-| **RazorCloud** | `SaaS` | Plataforma multi-tenant de gestão e agendamento com **Next.js** e **Row Level Security (RLS)** | [Ver perfil](https://github.com/ferreiratheone?tab=repositories) |
-| **SaintLanessa** | `E-commerce` | Vitrine digital B2C com painel administrativo e checkout integrado | [Ver perfil](https://github.com/ferreiratheone?tab=repositories) |
-| **ConsertaAqui** | `Web App` | Sistema web de gestão técnica e geração automatizada de laudos | [Ver perfil](https://github.com/ferreiratheone?tab=repositories) |
-| **Sueth FPS** | `Desktop / Perf` | Utilitário desktop em **C# / C++** para otimização de sistema e baixa latência | [Acessar Deploy](https://suethfps.netlify.app) |
-| **GBC Engine** | `Data / ERP` | Indexador corporativo de **+90.000 itens** sincronizado ao ERP DebX | [Ver perfil](https://github.com/ferreiratheone?tab=repositories) |
-
-> *Dica: nos projetos públicos acima, troque o link `[Ver perfil]` pela URL direta do repositório correspondente.*
-
-<br/>
-
-<!-- STACK TECNOLÓGICA -->
-<div align="center">
-
-### `//` Tech Stack
-
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,cpp,cs,py,java,postgres,supabase,firebase,linux&perline=7" alt="Tech Stack" />
-</a>
-
-</div>
-
-<br/>
-
-<!-- COBRINHA DE CONTRIBUIÇÕES (GERADA NO PRÓPRIO REPO VIA GITHUB ACTIONS - NÃO SAI DO AR) -->
-<div align="center">
-
-### `//` Atividade de Contribuições
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferreiratheone/ferreiratheone/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ferreiratheone/ferreiratheone/output/github-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/ferreiratheone/ferreiratheone/output/github-snake.svg" />
-</picture>
-
-</div>
-
-<!-- FOOTER -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:003B20,100:050505&height=90&section=footer&text=root%40ferreira%3A~%24%20exit%200&fontSize=14&fontColor=00FF66&fontAlignY=68" width="100%" alt="Footer" />
 </div>
