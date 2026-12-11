@@ -59,7 +59,7 @@
     <rect x="478" y="290" width="386.0" height="6" rx="3" fill="#1F2937" />
     <rect x="478" y="290" width="17.25" height="6" rx="3" fill="#336791" />
 
-  <text x="478" y="330" fill="#9CA3AF" font-size="11.5" class="sans">atualizado em 2026-12-10</text>
+  <text x="478" y="330" fill="#9CA3AF" font-size="11.5" class="sans">atualizado em 2026-12-11</text>
 
   <!-- Bottom Summary Bar -->
   <rect x="16" y="364" width="868" height="90" rx="10" fill="#05080B" stroke="#9CA3AF" stroke-opacity="0.65" stroke-width="1.1" />
